@@ -6,15 +6,23 @@ public class FizzBuzzTest {
     public void poinnoZwrocic1() {
         FizzBuzz fizzBuzz = new FizzBuzz();
 
-        int wynik = fizzBuzz.gra(1);
-        Assertions.assertEquals(1, wynik);
+        String wynik = fizzBuzz.gra(1);
+        Assertions.assertEquals("1", wynik);
     }
 
     @Test
     public void poinnoZwrocicliczbe() {
         FizzBuzz fizzBuzz = new FizzBuzz();
 
-        int wynik = fizzBuzz.gra(2);
-        Assertions.assertEquals(2, wynik);
+        String wynik = fizzBuzz.gra(2);
+        Assertions.assertEquals("2", wynik);
+    }
+
+    @Test
+    public void poinnoZwrocicFizz() {
+        FizzBuzz fizzBuzz = new FizzBuzz();
+
+        String wynik = fizzBuzz.gra(3);
+        Assertions.assertEquals("Fizz", wynik);
     }
 }

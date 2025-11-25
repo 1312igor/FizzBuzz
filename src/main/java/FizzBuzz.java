@@ -1,6 +1,10 @@
 public class FizzBuzz {
 
-    public int gra(int liczba) {
-        return liczba;
+    public String gra(int liczba) {
+        if (liczba % 3 == 0) {
+            return "Fizz";
+        } else {
+            return String.valueOf(liczba);
+        }
     }
 }
